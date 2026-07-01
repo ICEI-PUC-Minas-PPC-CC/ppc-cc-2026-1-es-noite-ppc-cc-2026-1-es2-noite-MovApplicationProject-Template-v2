@@ -1,23 +1,25 @@
-# TÍTULO DO PROJETO
+# SALVOU
 
-`CURSO`
+`CIÊNCIAS DA COMPUTAÇÃO`
 
-`DISCIPLINA`
+`ENGENHARIA DE SOFTWARE II`
 
-`SEMESTRE`
+`01-2026`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+O presente documento tem como objetivo apresentar o desenvolvimento de um software de Customer Relationship Management (CRM) que facilita a gestão de clientes para autônomos e microempreendedores individuais (MEIs). 
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
+* Brenda Caroline Tristão
+* Daniely Fernanda Poscidonio
+* João Gabriel Bernardes de Oliveira
+* Gabriel Alencar do Lago
+* Henrique de Souza Rocha
+* Yasmin Karoline Alcisio Corona 
 
 ## Orientador
 
-* Nome completo do professor 1
+* Diego Roberto Gonçalves de Pontes
 
 ## Instruções de utilização
 
@@ -27,18 +29,12 @@ Assim que a primeira versão do sistema estiver disponível, deverá complementa
 
 <ol>
 <li><a href="docs/01-Documentação de Contexto.md"> Documentação de Contexto</a></li>
-<li><a href="docs/02-Especificação do Projeto.md"> Especificação do Projeto</a></li>
-<li><a href="docs/03-Metodologia.md"> Metodologia</a></li>
-<li><a href="docs/04-Projeto de Interface.md"> Projeto de Interface</a></li>
-<li><a href="docs/05-Arquitetura da Solução.md"> Arquitetura da Solução</a></li>
-<li><a href="docs/06-Template Padrão da Aplicação.md"> Template Padrão da Aplicação</a></li>
-<li><a href="docs/07-Programação de Funcionalidades.md"> Programação de Funcionalidades</a></li>
-<li><a href="docs/08-Plano de Testes de Software.md"> Plano de Testes de Software</a></li>
-<li><a href="docs/09-Registro de Testes de Software.md"> Registro de Testes de Software</a></li>
-<li><a href="docs/10-Plano de Testes de Usabilidade.md"> Plano de Testes de Usabilidade</a></li>
-<li><a href="docs/11-Registro de Testes de Usabilidade.md"> Registro de Testes de Usabilidade</a></li>
-<li><a href="docs/12-Apresentação do Projeto.md"> Apresentação do Projeto</a></li>
-<li><a href="docs/13-Referências.md"> Referências</a></li>
+<li><a href="docs/Salvou%20-%20Warmup.pdf"> Salvou - Warmup</a></li>
+<li><a href="docs/Sprint 1.md"> Sprint 1 - Análise dos Requisitos e Identificação das Classes</a></li>
+<li><a href="docs/Sprint 2.md"> Sprint 2 - Modelagem de Classes e Relacionamentos</a></li>
+<li><a href="docs/Sprint 3.md"> Sprint 3 - Definição da Arquitetura do Sistema</a></li>
+<li><a href="docs/Sprint 4.md"> Sprint 4 - Organização, Integração e Planejamento do MVP</a></li>
+<li><a href="docs/Sprint 5.md"> Sprint 5 - Implementação do MVP</a></li>
 </ol>
 
 # Código
